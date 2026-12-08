@@ -20,7 +20,7 @@ For my portion of the disassembly, I worked on taking apart the engine assembly,
 
 Through the disassembly, I was able to get a better understanding of how each of these components works individually and how they are integrated into the overall system.
 
-## Teardown Video
+### Teardown Video
 
 [![Weed Wacker Mechanical Teardown](https://img.youtube.com/vi/PK36jZTwYeE/0.jpg)](https://youtu.be/PK36jZTwYeE)
 
@@ -30,10 +30,12 @@ Through the disassembly, I was able to get a better understanding of how each of
 
 ![Carburetor dimensions]({{ "/assets/images/carburetor-dimensions.jpg" | relative_url }})
 
-To begin the analysis of the carburetor, I measured the diameters of the inlet, Venturi throat, and outlet. For the Venturi throat, I utilized the manufacturer specifications to get a more accurate diameter. From these dimensions, I calculated the cross-sectional area at each of the three locations.
+To begin the analysis of the carburetor, I measured the diameters of the inlet, Venturi throat, and outlet. For the Venturi throat, I utilized the manufacturer specifications to get a more accurate diameter.
+
+From these dimensions, I calculated the cross-sectional area at each of the three locations.
 
 | Location | Diameter | Cross-Sectional Area |
-|---|---|---|
+| --- | --- | --- |
 | Inlet | 18.60 mm | 2.73 × 10⁻⁴ m² |
 | Venturi Throat | 9.52 mm | 7.12 × 10⁻⁵ m² |
 | Outlet | 13.60 mm | 1.45 × 10⁻⁴ m² |
@@ -49,16 +51,16 @@ With the cross-sectional areas and volumetric airflow rate determined, I was the
 Assuming steady and incompressible flow through the carburetor, I utilized the continuity equation to determine the velocity of the air at each of the three cross-sectional areas.
 
 | Location | Air Velocity |
-|---|---|
+| --- | --- |
 | Inlet | 12.4 m/s |
 | Venturi Throat | 47.6 m/s |
 | Outlet | 23.4 m/s |
 
 From these results, we can see that the velocity of the air increases significantly as it reaches the Venturi throat due to the decrease in cross-sectional area.
 
-Utilizing Bernoulli's equation, we can then look at how this change in velocity influences the static pressure throughout the carburetor. At the Venturi throat, we found a pressure decrease of approximately 1.29 kPa relative to the inlet. This pressure difference is what allows fuel to be drawn into the airflow and mixed with the incoming air.
+Utilizing Bernoulli's equation, we can then look at how this change in velocity influences the static pressure throughout the carburetor. At the Venturi throat, we found a pressure decrease of approximately 1.29 kPa relative to the inlet.
 
-Although these calculations were done under ideal conditions, they allow us to understand how the geometry of the carburetor is utilized to deliver fuel into the engine.
+This pressure difference is what allows fuel to be drawn into the airflow and mixed with the incoming air. Although these calculations were done under ideal conditions, they allow us to understand how the geometry of the carburetor is utilized to deliver fuel into the engine.
 
 ## Fluid-Mechanical Dissection Video
 
